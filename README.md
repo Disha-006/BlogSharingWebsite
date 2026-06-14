@@ -136,7 +136,7 @@ If you're using different credentials, update the connection details in `backend
 
 ## 👤 Default Accounts
 
-### Admin Account
+### Admin Account(demo)
 - **Username**: admin
 - **Email**: admin@bloghub.com
 - **Password**: admin123
